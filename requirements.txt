@@ -1,0 +1,7 @@
+openai-whisper
+torch
+ffmpeg-python
+streamlit
+faiss-cpu
+openai
+transformers
